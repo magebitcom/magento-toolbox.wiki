@@ -5,8 +5,3 @@ The Magento Toolbox extension aims to enhance Magento and Adobe Commerce develop
 Our goal is to provide the same features as the Magento2 community plugin for PHPStorm, and even go beyond that.
 
 
-***
-
-Developed and maintained by [Magebit](https://magebit.com/)
-
-![image](https://github.com/user-attachments/assets/a221ee32-1cb4-44e1-a67e-e7a2c0f9c0eb)
