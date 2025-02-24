@@ -1,4 +1,3 @@
-***
 
 Developed and maintained by [Magebit](https://magebit.com/)
 
