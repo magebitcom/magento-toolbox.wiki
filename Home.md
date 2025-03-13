@@ -53,4 +53,5 @@ Our goal is to provide the same features as the Magento2 community plugin for PH
 - [ ] Command - generator for new Data patch with product EAV attribute
 - [ ] Command - generator for new Data patch
 - [x] Code lens - generator for new Observer
+- [ ] Snippet - code snippets for XML files
 
