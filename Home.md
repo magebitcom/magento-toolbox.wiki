@@ -31,19 +31,19 @@ Our goal is to provide the same features as the Magento2 community plugin for PH
 - [ ] Command - generator for new Entity (CRUD)
 - [ ] Command - generator for new Email template
 - [ ] Command - generator for new Web API endpoint
-- [ ] Command - generator for new sample layout.xml file
-- [ ] Command - generator for new sample page_types.xml file
-- [ ] Command - generator for new sample crontab.xml file
-- [ ] Command - generator for new sample email_templates.xml file
-- [ ] Command - generator for new sample sections.xml file
-- [ ] Command - generator for new sample fieldset.xml file
-- [ ] Command - generator for new sample view.xml file
-- [ ] Command - generator for new sample indexer.xml file
-- [ ] Command - generator for new sample mview.xml file
-- [ ] Command - generator for new sample widget.xml file
-- [ ] Command - generator for new sample extension_attributes.xml file
+- [x] Command - generator for new sample layout xml file
+- [x] Command - generator for new sample page_types.xml file
+- [x] Command - generator for new sample crontab.xml file
+- [x] Command - generator for new sample email_templates.xml file
+- [x] Command - generator for new sample sections.xml file
+- [x] Command - generator for new sample fieldset.xml file
+- [x] Command - generator for new sample view.xml file
+- [x] Command - generator for new sample indexer.xml file
+- [x] Command - generator for new sample mview.xml file
+- [x] Command - generator for new sample widget.xml file
+- [x] Command - generator for new sample extension_attributes.xml file
 - [x] Command - generator for new sample system.xml file
-- [ ] Command - generator for new sample config.xml file
+- [x] Command - generator for new sample config.xml file
 - [x] Command - generator for new sample webapi.xml file
 - [x] Command - generator for new sample di.xml file
 - [x] Command - generator for new sample acl.xml file
