@@ -30,21 +30,3 @@ This command is also available in the right-click context menu when you click an
 Generate sample XML configuration files in the `etc` directory. All of these commands are also available in the File Explorer context menu
 
 ![image](https://github.com/user-attachments/assets/d951f5d9-c3cb-458f-8f7b-858b6853778b)
-
-### Generate `events.xml`:
-`Ctrl-Shift-P` -> `Magento Toolbox: Generate Events XML`
-
-### Generate `schema.graphqls`:
-`Ctrl-Shift-P` -> `Magento Toolbox: Generate GraphQL Schema File`
-
-### Generate `routes.xml`:
-`Ctrl-Shift-P` -> `Magento Toolbox: Generate Routes XML`
-
-### Generate `acl.xml`:
-`Ctrl-Shift-P` -> `Magento Toolbox: Generate ACL XML`
-
-### Generate `di.xml`:
-`Ctrl-Shift-P` -> `Magento Toolbox: Generate DI XML`
-
-### Generate `webapi.xml`:
-`Ctrl-Shift-P` -> `Magento Toolbox: Generate Webapi XML`
