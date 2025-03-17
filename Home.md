@@ -9,7 +9,7 @@ Our goal is to provide the same features as the Magento2 community plugin for PH
 
 ### Currently planned features
 
-- [ ] Command - Jump to module
+- [x] Command - Jump to module
 - [x] Decoration - line makers from plugin subject class to plugin class
 - [x] Command - command to generate and set up URN catalog
 - [ ] Autocomplete - PHP Class and method autocomplete in XML files
