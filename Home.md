@@ -12,6 +12,8 @@ Our goal is to provide the same features as the Magento2 community plugin for PH
 - [x] Command - Jump to module
 - [x] Decoration - line makers from plugin subject class to plugin class
 - [x] Command - command to generate and set up URN catalog
+- [x] Definition - PHP class & interface hover info and jump-to-definition in XML files
+- [x] Definition - Jump-to-definition for modules in module.xml and routes.xml
 - [ ] Autocomplete - PHP Class and method autocomplete in XML files
 - [ ] Autocomplete - Parent menu item autocomplete and definitions in menu.xml
 - [x] Context command - Copy Magento path for JS, PHTML, CSS and Image files
@@ -20,13 +22,13 @@ Our goal is to provide the same features as the Magento2 community plugin for PH
 - [x] Command - generator for new Preference
 - [x] Command - generator for new Observer
 - [x] Command - generator for new Block
-- [ ] Command - generator for new ViewModel
+- [x] Command - generator for new ViewModel
 - [ ] Command - generator for new GraphQL Resolver
 - [ ] Command - generator for new CLI command
 - [ ] Command - generator for new CRON job
 - [ ] Command - generator for new CRON group
 - [ ] Command - generator for new Controller
-- [ ] Command - generator for new CRON job
+- [x] Command - generator for new CRON job
 - [ ] Command - command for overriding a view file
 - [ ] Command - generator for new UI Component Grid
 - [ ] Command - generator for new Entity (CRUD)
@@ -52,7 +54,7 @@ Our goal is to provide the same features as the Magento2 community plugin for PH
 - [ ] Command - generator for new Data patch with customer EAV attribute
 - [ ] Command - generator for new Data patch with category EAV attribute
 - [ ] Command - generator for new Data patch with product EAV attribute
-- [ ] Command - generator for new Data patch
+- [x] Command - generator for new Data patch
 - [x] Code lens - generator for new Observer
 - [ ] Snippet - code snippets for XML files
 
