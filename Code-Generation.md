@@ -26,6 +26,17 @@ This command is also available in the right-click context menu when you click an
 ![image](https://github.com/user-attachments/assets/ba6f04cf-f23a-4ae9-87dd-1b68cbdc1491)
 ![image](https://github.com/user-attachments/assets/e3f1d720-41c2-4d0c-86e3-13f77cbec667)
 
+## Data patch generation
+`Ctrl-Shift-P` -> `Magento Toolbox: Generate data patch`
+
+![image](https://github.com/user-attachments/assets/dd4cc941-a614-4445-a2d7-1e243d5fc055)
+
+## ViewModel generation
+`Ctrl-Shift-P` -> `Magento Toolbox: Generate ViewModel`
+
+![image](https://github.com/user-attachments/assets/0b5f3e9f-0927-4c82-b75a-3ee56e00b16a)
+
+
 ## Sample XML file generation
 Generate sample XML configuration files in the `etc` directory. All of these commands are also available in the File Explorer context menu
 
