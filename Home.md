@@ -1,4 +1,4 @@
-# Magento Toolbox extension for VS Code, Cursor (and other favors)
+# Magento Toolbox extension for VS Code, Cursor (and other flavors)
 
 The Magento Toolbox extension aims to enhance Magento and Adobe Commerce development in VS Code by providing code definitions, code generation, autocomplete, and other features.
 
