@@ -19,3 +19,9 @@ Clicking event names will take you to the `di.xml` file where the observer is re
 Hovering dispatched events will list all Observers that listen to this event
 
 ![image](https://github.com/user-attachments/assets/685dd196-62a7-4b31-86df-2c8cf564fc3c)
+
+## ACL rule decorations
+Hovering ACL IDs will show information about it
+
+![image](https://github.com/user-attachments/assets/0c1d324d-d2ea-419e-8af0-1b9359cd5770)
+
