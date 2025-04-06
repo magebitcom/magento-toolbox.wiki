@@ -14,7 +14,12 @@ Our goal is to provide the same features as the Magento2 community plugin for PH
 - [x] Command - command to generate and set up URN catalog
 - [x] Definition - PHP class & interface hover info and jump-to-definition in XML files
 - [x] Definition - Jump-to-definition for modules in module.xml and routes.xml
-- [ ] Autocomplete - PHP Class and method autocomplete in XML files
+- [ ] Definition - Jump-to-definition for ACLs
+- [ ] Definition - Jump-to-definition for templates
+- [ ] Autocomplete - PHP Class autocomplete in XML files
+- [ ] Autocomplete - ACL autocomplete in XML files
+- [ ] Autocomplete - Module autocomplete in XML files
+- [ ] Autocomplete - Template path autocomplete in XML files
 - [ ] Autocomplete - Parent menu item autocomplete and definitions in menu.xml
 - [x] Context command - Copy Magento path for JS, PHTML, CSS and Image files
 - [x] Command - generator for new Module
