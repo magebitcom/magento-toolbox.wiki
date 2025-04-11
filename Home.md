@@ -2,7 +2,12 @@
 
 The Magento Toolbox extension aims to enhance Magento and Adobe Commerce development in VS Code by providing code definitions, code generation, autocomplete, and other features.
 
-Our goal is to provide the same features as the Magento2 community plugin for PHPStorm, and even go beyond that.
+Magento Extension is available in the
+- [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=magebit.magebit-magento-toolbox)
+- [Cursor Marketplace](https://marketplace.cursorapi.com/items?itemName=magebit.magebit-magento-toolbox)
+- [Open VSX Registry](https://open-vsx.org/extension/magebit/magebit-magento-toolbox)
+
+You can also download a standalone .vsx file from the Releases page
 
 **Check out the sidebar menu for information about the available features**
 
