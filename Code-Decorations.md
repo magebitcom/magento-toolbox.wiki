@@ -20,6 +20,12 @@ Hovering dispatched events will list all Observers that listen to this event
 
 ![image](https://github.com/user-attachments/assets/685dd196-62a7-4b31-86df-2c8cf564fc3c)
 
+## Cron job decorations
+
+![image](https://github.com/user-attachments/assets/728cf9e1-f53a-4210-89f0-3f317b0a1f60)
+![image](https://github.com/user-attachments/assets/569ad92f-c5e9-4ff3-83d0-c816a5e7d0ca)
+
+
 ## Module decorations
 
 ![image](https://github.com/user-attachments/assets/bf3d44d9-7845-4bdb-91b5-14f0a656dbd8)
