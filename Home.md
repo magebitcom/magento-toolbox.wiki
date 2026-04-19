@@ -21,10 +21,17 @@ You can also download a standalone .vsx file from the Releases page
 - [x] Definition - Jump-to-definition for modules in module.xml and routes.xml
 - [x] Definition - Jump-to-definition for ACLs
 - [x] Definition - Jump-to-definition for templates
+- [x] Definition - Jump-to-definition for themes (parent theme in theme.xml)
+- [x] Definition - Jump-to-definition for layout blocks, containers, handles and `<move>` targets
+- [x] Hover - Layout blocks, containers, update handles, move element/destination
 - [x] Autocomplete - PHP Class autocomplete in XML files
 - [x] Autocomplete - ACL autocomplete in XML files
 - [x] Autocomplete - Module autocomplete in XML files
 - [x] Autocomplete - Template path autocomplete in XML files
+- [x] Autocomplete - Layout block names, container names and update handles
+- [x] References / Rename - Layout block & container names, update handles
+- [x] Diagnostics - Layout, DI, ACL, modules, plugins, observers, preferences, virtual types, Web API
+- [x] Quick fixes - Fix module name, make plugin method public, remove `cacheable="false"`
 - [ ] Autocomplete - Parent menu item autocomplete and definitions in menu.xml
 - [x] Context command - Copy Magento path for JS, PHTML, CSS and Image files
 - [x] Command - generator for new Module

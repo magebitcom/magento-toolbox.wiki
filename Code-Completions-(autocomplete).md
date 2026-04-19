@@ -13,3 +13,23 @@
 ## Template path completions
 
 ![image](https://github.com/user-attachments/assets/05659053-375e-4d42-89f9-e59f19a5577a)
+
+## Layout block name completions
+
+Inside `layout/*.xml` and `page_layout/*.xml`, block names from the current area (plus base) are suggested for:
+
+- `<referenceBlock name="...">`
+- `<move element="...">`
+- `<move destination="...">`
+
+## Layout container name completions
+
+Container names are suggested for:
+
+- `<referenceContainer name="...">`
+- `<move destination="...">`
+- `<move element="...">`
+
+## Layout update handle completions
+
+Inside `<update handle="...">`, every indexed layout filename is suggested (area-scoped to the current file).
